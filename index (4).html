@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embedded Linux – Study Notebook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<!-- FIX: these two paths now point at files that really exist in the repo -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"><i id="barfill"></i></div>
+<header class="top">
+  <button id="menu" aria-label="Open menu">☰</button>
+  <a class="brand" href="#/home"><b>EL</b><span id="brand">Embedded Linux</span></a>
+  <button id="searchbtn" class="pill" aria-label="Search">🔍 <span>Search notes</span> <kbd>Ctrl K</kbd></button>
+  <button id="theme" aria-label="Dark or light mode">◐</button>
+</header>
+<aside id="nav" aria-label="Contents"></aside>
+<div id="scrim"></div>
+<main id="view" tabindex="-1"></main>
+<nav class="tabbar" aria-label="Main">
+  <a href="#/home" data-r="home">🏠<span>Home</span></a>
+  <a href="#/unit/u3" data-r="unit">📒<span>Notes</span></a>
+  <a href="#/practice" data-r="practice">🎮<span>Practice</span></a>
+  <a href="#/saved" data-r="saved">★<span>Saved</span></a>
+  <a href="#/about" data-r="about">ℹ️<span>About</span></a>
+</nav>
+<dialog id="sm"><input id="sq" type="search" placeholder="Search all notes…" autocomplete="off"><ul id="sr"></ul></dialog>
+<!-- Data files first (they fill window.DATA), then the app -->
+<script src="meta.js"></script>
+<script src="unit3.js"></script>
+<script src="unit4.js"></script>
+<script src="unit5.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
