@@ -1,0 +1,17 @@
+.flip-flap {
+  perspective: 600px;
+  display: inline-block;
+  cursor: pointer;
+}
+.flap-cover {
+  background: var(--unit-4);
+  border-bottom: 2px dashed rgba(0,0,0,0.2);
+  transform-origin: top center;
+  transition: transform 0.35s ease;
+  padding: 2px 8px;
+  font-family: var(--ink-handwriting);
+}
+.flip-flap.revealed .flap-cover {
+  transform: rotateX(165deg);
+  opacity: 0.35;
+}
